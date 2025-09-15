@@ -5,16 +5,10 @@
 [![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-blue?style=for-the-badge)](https://modelcontextprotocol.io/)
 [![Google AI](https://img.shields.io/badge/Google_AI-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://aistudio.google.com/)
 
-[![License: ISC](https://img.shields.io/badge/License-ISC-yellow.svg)](https://opensource.org/licenses/ISC)
-[![npm version](https://badge.fury.io/js/mcp-server-and-client.svg)](https://badge.fury.io/js/mcp-server-and-client)
-[![Build Status](https://img.shields.io/github/workflow/status/username/mcp-server-and-client/CI)](https://github.com/username/mcp-server-and-client/actions)
-[![Issues](https://img.shields.io/github/issues/username/mcp-server-and-client)](https://github.com/username/mcp-server-and-client/issues)
-[![Pull Requests](https://img.shields.io/github/issues-pr/username/mcp-server-and-client)](https://github.com/username/mcp-server-and-client/pulls)
-[![Stars](https://img.shields.io/github/stars/username/mcp-server-and-client?style=social)](https://github.com/username/mcp-server-and-client/stargazers)
 
 A simple user management system that lets you create, view, and manage users through a chat-like interface powered by Google AI.
 
-## 🚀 What This Project Does
+## What This Project Does
 
 This project helps you manage users in a smart way. It has two main parts:
 
@@ -113,7 +107,7 @@ The client provides an interactive menu with the following options:
 3. **Resources** - Access server resources (view all users, get user details)
 4. **Prompts** - Use server prompts for AI-assisted user generation
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 mcp-server-and-client-main/
@@ -126,9 +120,3 @@ mcp-server-and-client-main/
 ├── tsconfig.json         # TypeScript configuration
 └── README.md             # This file
 ```
-
-### Environment Variables
-
-Required environment variables:
-
-- `GEMINI_API_KEY` - Your Google Gemini API key for AI features
